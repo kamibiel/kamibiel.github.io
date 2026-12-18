@@ -2,7 +2,7 @@ export const contato = {
   email: 'gabriel.o.bonifacio@gmail.com',
   linkedin: 'https://www.linkedin.com/in/gabriel-bonif%C3%A1cio-oliveira-403298138/',
   github: 'https://github.com/kamibiel',
-  instagram: 'https://www.instagram.com/kamibieloficial/',
+  instagram: 'https://www.instagram.com/gabs.boliveira/',
   x: 'https://x.com/gabs_boliveira',
   discord: '.kamibiel',
 }
